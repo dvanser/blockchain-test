@@ -1,10 +1,12 @@
 import React, { Fragment, useContext } from "react";
 import { useHistory, useLocation } from "react-router-dom";
 import "./style.css";
+import "../wallet/style.css";
 
 import { logout } from "./Action";
 import { LayoutContext } from "../index";
 import { isAdmin } from "../auth/fetchApi";
+import { ConnectWallet } from "../wallet";
 
 const Navber = (props) => {
   const history = useHistory();
@@ -356,6 +358,10 @@ const Navber = (props) => {
               <span className="absolute top-0 ml-6 mt-1 bg-yellow-700 rounded px-1 text-white text-xs hover:text-gray-200 font-semibold">
                 {data.cartProduct !== null ? data.cartProduct.length : 0}
               </span>
+            </div>
+            {/* Connect Wallet Button */}
+            <div className="ml-2">
+              <ConnectWallet />
             </div>
           </div>
         </div>

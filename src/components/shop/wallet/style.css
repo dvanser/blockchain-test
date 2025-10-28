@@ -1,0 +1,12 @@
+.walletDropdown {
+  display: none;
+  min-width: 16rem;
+}
+
+.walletDropdownBtn:hover .walletDropdown {
+  display: block;
+}
+
+.walletDropdownBtn:focus-within .walletDropdown {
+  display: block;
+}
